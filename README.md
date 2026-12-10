@@ -69,8 +69,13 @@ A responsive business website for an interior materials supply and installation 
 
 🔗 **Live Demo:** [New Look Interior Decorator](https://new-look-xi.vercel.app/)
 
-New Look Work Management System (Full-Stack ERP) | Next.js, TypeScript, Prisma, PostgreSQL, Vercel
-Live: https://nl-work-management-system.vercel.app/
+💼 **3. New Look Work Management System – Full-Stack ERP**
 
-Automated end-to-end estimation, billing, and live Inventory management across Site Measurements, Price/Initial/Detailed Quotations, Stage Payments, Site Material Dispatches/Bills, and Walk-in Shop Invoices using exact BigInt arithmetic, 6 branded jsPDF exports, low-stock alerts, movement history, and atomic PostgreSQL row-level locking (FOR UPDATE).
+A full-stack ERP system designed to streamline business operations, automate project estimations, billing, and inventory management.
 
+- Developing end-to-end workflows for site measurements, quotations, billing, and stage payments.
+- Implementing real-time inventory tracking, material dispatches, and low-stock alerts.
+- Building automated PDF exports for quotations, invoices, and business documents.
+- Implementing secure database transactions and inventory management using PostgreSQL.
+
+🔗 **Live Demo:** [New Look Work Management System](https://nl-work-management-system.vercel.app/)
