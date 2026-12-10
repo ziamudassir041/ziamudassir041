@@ -49,3 +49,28 @@ I'm passionate about problem-solving, learning new technologies, and turning ide
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
+# 🚀 Featured Projects
+
+### 🏏 1. Sports Booking Application – Swingly
+A full-stack sports booking platform designed to simplify discovering and booking sports facilities.
+
+- Developing a responsive and user-friendly booking interface.
+- Working on sports facility discovery and booking workflows.
+- Testing application functionality and user experience.
+
+🔗 **Live Demo:** [Swingly](https://swingly-two.vercel.app/)
+
+### 🏠 2. New Look Interior Decorator – Business Website
+A responsive business website for an interior materials supply and installation business.
+
+- Developed a responsive website showcasing business services and materials.
+- Added project galleries, customer reviews, and FAQs.
+- Integrated WhatsApp for customer enquiries.
+
+🔗 **Live Demo:** [New Look Interior Decorator](https://new-look-xi.vercel.app/)
+
+New Look Work Management System (Full-Stack ERP) | Next.js, TypeScript, Prisma, PostgreSQL, Vercel
+Live: https://nl-work-management-system.vercel.app/
+
+Automated end-to-end estimation, billing, and live Inventory management across Site Measurements, Price/Initial/Detailed Quotations, Stage Payments, Site Material Dispatches/Bills, and Walk-in Shop Invoices using exact BigInt arithmetic, 6 branded jsPDF exports, low-stock alerts, movement history, and atomic PostgreSQL row-level locking (FOR UPDATE).
+
